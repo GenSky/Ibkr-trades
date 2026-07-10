@@ -1,0 +1,28 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: sqlite:////data/journal.sqlite
+      CALENDAR_TIMEZONE: America/Los_Angeles
+      IBKR_REPORT_TIMEZONE: America/New_York
+      # Set SEED_DEMO=false for a clean database
+      SEED_DEMO: ${SEED_DEMO:-true}
+      # Optional Flex sync: put real values in a root .env file (never commit it)
+      IBKR_FLEX_SYNC_ENABLED: ${IBKR_FLEX_SYNC_ENABLED:-false}
+      IBKR_FLEX_TOKEN: ${IBKR_FLEX_TOKEN:-}
+      IBKR_ACTIVITY_QUERY_ID: ${IBKR_ACTIVITY_QUERY_ID:-}
+      IBKR_TRADE_QUERY_ID: ${IBKR_TRADE_QUERY_ID:-}
+    volumes:
+      - journal-data:/data
+    expose:
+      - "8000"
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "5173:80"
+
+volumes:
+  journal-data:

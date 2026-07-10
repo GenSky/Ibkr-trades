@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA. Contains fields no adapter knows about; they must be
+     preserved in raw rows and listed as unknown in diagnostics. -->
+<FlexQueryResponse queryName="synthetic-unknown-fields" type="AF">
+  <FlexStatements count="1">
+    <FlexStatement accountId="U7654321" fromDate="20260501" toDate="20260531" period="Custom" whenGenerated="20260601;060000">
+      <Trades>
+        <Trade accountId="U7654321" currency="USD" assetCategory="STK" symbol="DIS" description="WALT DISNEY CO" conid="6459" listingExchange="NYSE" exchange="NYSE" multiplier="1" tradeID="T7001" ibExecID="E7001" transactionID="X7001" ibOrderID="O7001" dateTime="20260511;100000" tradeDate="20260511" settleDateTarget="20260512" transactionType="ExchTrade" buySell="BUY" quantity="30" tradePrice="110.00" proceeds="-3300.00" taxes="0" ibCommission="-1.00" netCash="-3301.00" openCloseIndicator="O" notes="" fifoPnlRealized="0" reportDate="20260511" quantumFlags="A7" mysteryMetric="42.7"/>
+        <Trade accountId="U7654321" currency="USD" assetCategory="STK" symbol="DIS" description="WALT DISNEY CO" conid="6459" listingExchange="NYSE" exchange="NYSE" multiplier="1" tradeID="T7002" ibExecID="E7002" transactionID="X7002" ibOrderID="O7002" dateTime="20260512;140000" tradeDate="20260512" settleDateTarget="20260513" transactionType="ExchTrade" buySell="SELL" quantity="-30" tradePrice="112.00" proceeds="3360.00" taxes="0" ibCommission="-1.00" netCash="3359.00" openCloseIndicator="C" notes="" fifoPnlRealized="58.00" reportDate="20260512" quantumFlags="B9" mysteryMetric="43.1"/>
+      </Trades>
+    </FlexStatement>
+  </FlexStatements>
+</FlexQueryResponse>

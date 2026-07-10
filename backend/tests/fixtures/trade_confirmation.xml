@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA. Trade Confirmation Flex: E1002 duplicates the
+     activity report (dedupe), JPM trades are new. -->
+<FlexQueryResponse queryName="synthetic-trade-confirmation" type="TCF">
+  <FlexStatements count="1">
+    <FlexStatement accountId="U7654321" fromDate="20260303" toDate="20260320" period="Custom" whenGenerated="20260320;180000">
+      <TradeConfirms>
+        <TradeConfirm accountId="U7654321" currency="USD" assetCategory="STK" symbol="AAPL" description="APPLE INC" conid="265598" listingExchange="NASDAQ" exchange="NASDAQ" multiplier="1" tradeID="T1002" execID="E1002" transactionID="X1002" orderID="O1002" dateTime="20260303;100000" tradeDate="20260303" settleDate="20260304" transactionType="ExchTrade" buySell="SELL" quantity="-100" price="195.50" proceeds="19550.00" commission="-1.00" netCash="19549.00" reportDate="20260303"/>
+        <TradeConfirm accountId="U7654321" currency="USD" assetCategory="STK" symbol="JPM" description="JPMORGAN CHASE" conid="1520593" listingExchange="NYSE" exchange="NYSE" multiplier="1" tradeID="T6001" execID="E6001" transactionID="X6001" orderID="O6001" dateTime="20260316;094500" tradeDate="20260316" settleDate="20260317" transactionType="ExchTrade" buySell="BUY" quantity="40" price="210.00" proceeds="-8400.00" commission="-1.00" netCash="-8401.00" reportDate="20260316"/>
+        <TradeConfirm accountId="U7654321" currency="USD" assetCategory="STK" symbol="JPM" description="JPMORGAN CHASE" conid="1520593" listingExchange="NYSE" exchange="NYSE" multiplier="1" tradeID="T6002" execID="E6002" transactionID="X6002" orderID="O6002" dateTime="20260318;110000" tradeDate="20260318" settleDate="20260319" transactionType="ExchTrade" buySell="SELL" quantity="-40" price="215.00" proceeds="8600.00" commission="-1.00" netCash="8599.00" reportDate="20260318"/>
+      </TradeConfirms>
+    </FlexStatement>
+  </FlexStatements>
+</FlexQueryResponse>

@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-term-bg text-term-text antialiased;
+  }
+  /* Monospace, aligned numerals everywhere numbers appear */
+  .num {
+    font-variant-numeric: tabular-nums;
+    @apply font-mono;
+  }
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    @apply outline-none ring-2 ring-sky-500/70 ring-offset-1 ring-offset-term-bg;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-md border border-term-border bg-term-panel;
+  }
+  .field {
+    @apply rounded border border-term-border bg-term-raised px-2 py-1 text-sm text-term-text;
+  }
+  .th {
+    @apply px-2 py-1.5 text-left text-[11px] font-medium uppercase tracking-wider text-term-faint;
+  }
+  .td {
+    @apply px-2 py-1 text-xs;
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA. IBKR-reported fifoPnlRealized (60.00) deliberately
+     disagrees with the correct arithmetic (48.00) to exercise reconciliation
+     failure handling. -->
+<FlexQueryResponse queryName="synthetic-recon-fail" type="AF">
+  <FlexStatements count="1">
+    <FlexStatement accountId="U7654321" fromDate="20260501" toDate="20260531" period="Custom" whenGenerated="20260601;060000">
+      <Trades>
+        <Trade accountId="U7654321" currency="USD" assetCategory="STK" symbol="GME" description="GAMESTOP CORP" conid="36285627" listingExchange="NYSE" exchange="NYSE" multiplier="1" tradeID="T8001" ibExecID="E8001" transactionID="X8001" ibOrderID="O8001" dateTime="20260505;100000" tradeDate="20260505" settleDateTarget="20260506" transactionType="ExchTrade" buySell="BUY" quantity="10" tradePrice="20.00" proceeds="-200.00" taxes="0" ibCommission="-1.00" netCash="-201.00" openCloseIndicator="O" notes="" fifoPnlRealized="0" reportDate="20260505"/>
+        <Trade accountId="U7654321" currency="USD" assetCategory="STK" symbol="GME" description="GAMESTOP CORP" conid="36285627" listingExchange="NYSE" exchange="NYSE" multiplier="1" tradeID="T8002" ibExecID="E8002" transactionID="X8002" ibOrderID="O8002" dateTime="20260505;140000" tradeDate="20260505" settleDateTarget="20260506" transactionType="ExchTrade" buySell="SELL" quantity="-10" tradePrice="25.00" proceeds="250.00" taxes="0" ibCommission="-1.00" netCash="249.00" openCloseIndicator="C" notes="" fifoPnlRealized="60.00" reportDate="20260505"/>
+      </Trades>
+    </FlexStatement>
+  </FlexStatements>
+</FlexQueryResponse>

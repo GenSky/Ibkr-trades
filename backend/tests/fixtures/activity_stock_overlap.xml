@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST DATA. Overlapping report: repeats E1001/E1002 from
+     activity_stock.xml (must dedupe by ibExecID) and adds one new trade pair. -->
+<FlexQueryResponse queryName="synthetic-activity-overlap" type="AF">
+  <FlexStatements count="1">
+    <FlexStatement accountId="U7654321" fromDate="20260302" toDate="20260315" period="Custom" whenGenerated="20260316;060000">
+      <Trades>
+        <Trade accountId="U7654321" currency="USD" assetCategory="STK" symbol="AAPL" description="APPLE INC" conid="265598" listingExchange="NASDAQ" exchange="NASDAQ" multiplier="1" tradeID="T1001" ibExecID="E1001" transactionID="X1001" ibOrderID="O1001" dateTime="20260302;093100" tradeDate="20260302" settleDateTarget="20260303" transactionType="ExchTrade" buySell="BUY" quantity="100" tradePrice="190.00" proceeds="-19000.00" taxes="0" ibCommission="-1.00" netCash="-19001.00" openCloseIndicator="O" notes="" fifoPnlRealized="0" reportDate="20260302"/>
+        <Trade accountId="U7654321" currency="USD" assetCategory="STK" symbol="AAPL" description="APPLE INC" conid="265598" listingExchange="NASDAQ" exchange="NASDAQ" multiplier="1" tradeID="T1002" ibExecID="E1002" transactionID="X1002" ibOrderID="O1002" dateTime="20260303;100000" tradeDate="20260303" settleDateTarget="20260304" transactionType="ExchTrade" buySell="SELL" quantity="-100" tradePrice="195.50" proceeds="19550.00" taxes="0" ibCommission="-1.00" netCash="19549.00" openCloseIndicator="C" notes="" fifoPnlRealized="548.00" reportDate="20260303"/>
+        <Trade accountId="U7654321" currency="USD" assetCategory="STK" symbol="INTC" description="INTEL CORP" conid="270639" listingExchange="NASDAQ" exchange="NASDAQ" multiplier="1" tradeID="T1101" ibExecID="E1101" transactionID="X1101" ibOrderID="O1101" dateTime="20260312;100000" tradeDate="20260312" settleDateTarget="20260313" transactionType="ExchTrade" buySell="BUY" quantity="100" tradePrice="30.00" proceeds="-3000.00" taxes="0" ibCommission="-1.00" netCash="-3001.00" openCloseIndicator="O" notes="" fifoPnlRealized="0" reportDate="20260312"/>
+        <Trade accountId="U7654321" currency="USD" assetCategory="STK" symbol="INTC" description="INTEL CORP" conid="270639" listingExchange="NASDAQ" exchange="NASDAQ" multiplier="1" tradeID="T1102" ibExecID="E1102" transactionID="X1102" ibOrderID="O1102" dateTime="20260313;100000" tradeDate="20260313" settleDateTarget="20260314" transactionType="ExchTrade" buySell="SELL" quantity="-100" tradePrice="31.00" proceeds="3100.00" taxes="0" ibCommission="-1.00" netCash="3099.00" openCloseIndicator="C" notes="" fifoPnlRealized="98.00" reportDate="20260313"/>
+      </Trades>
+    </FlexStatement>
+  </FlexStatements>
+</FlexQueryResponse>

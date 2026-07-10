@@ -1,0 +1,44 @@
+# --- Privacy: never commit brokerage statements or secrets ---
+private-samples/
+uploads/
+*.xml
+*.csv
+*.sqlite
+*.sqlite3
+*.db
+.env
+.env.*
+!.env.example
+
+# Committed SYNTHETIC fixtures only (no real data). These are deliverables.
+!backend/tests/fixtures/*.xml
+!backend/tests/fixtures/*.csv
+!demo/*.xml
+!demo/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# Node
+node_modules/
+frontend/dist/
+.vite/
+coverage/
+
+# Playwright
+e2e/test-results/
+e2e/playwright-report/
+playwright/.cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
